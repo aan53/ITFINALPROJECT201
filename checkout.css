@@ -1,0 +1,189 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #0073e6;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a.is-active {
+    background-color: #0073e6;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-flexbox {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.checkout-form-main {
+    flex: 2;
+    min-width: 250px;
+}
+
+.order-summary-section {
+    flex: 1;
+    min-width: 200px;
+    background-color: #fafafa;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+    color: #0073e6;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0073e6;
+    box-shadow: 0 0 3px #0073e6;
+}
+
+.btn {
+    background-color: #0073e6;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: #005bb5;
+}
+
+.btnG {
+    background-color: #12d636;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btnG:hover {
+    background-color: #5ceb82;
+}
+
+#orderSummary {
+    background-color: #ffffff;
+    padding: 10px;
+}
+
+#orderSummary h3 {
+    color: #0073e6;
+    margin-top: 0;
+}
+
+#orderSummary p {
+    margin: 5px 0;
+}
+
+#orderSummary strong {
+    font-size: 16px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.badge {
+    background-color: #0073e6;
+    border-radius: 50%;
+    color: white;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+.main-content-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #0073e6;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.main-content-link:focus {
+    top: 10px;
+}

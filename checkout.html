@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestTestCheckOut</title>
+
+    <link rel="stylesheet" href="checkout.css" />
+
+</head>
+
+<body>
+
+
+
+    <p id="checkoutDesc"></p>
+
+    <script src="client.js" id="testNothing"></script>
+
+
+    <a class="main-content-link" href="#main-page">Click to go back to home page</a>
+
+    <header>
+        <h1> Sports Zone</h1>
+        <nav aria-label="Primary">
+            <ul class="navigation-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cart.html">Cart Items <span id = "cartState" class = "badge" aria-label = "Cart Items" >0</span></a></li>
+                <li><a class="is-active" href="checkout.html">Checkout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-page">
+        <section id="checkout-intro" aria-labelledby="checkout-header">
+            <h2 id="checkout-header">Checkout</h2>
+            <p> Finish your order by entering contact and shipping information</p>
+        </section>
+
+
+        <section id="checkout-container" aria-labelledby="checkout-form">
+            <h3 id="checkout-form">Customer Information</h3>
+            <div class="checkout-flexbox">
+
+                <div class="checkout-form-main">
+                    <form id="checkout-form" nonvalidate>
+
+                        <fieldset>
+                            <legend> Contact Info</legend>
+                            <label for="customerName">Customer Name</label>
+                            <input id="customerName" name="customerName" type="text" required/>
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email">
+                        </fieldset>
+                        <fieldset>
+                            <legend> Shipping Information</legend>
+                            <label for="customerAddress">Address</label>
+                            <input id="customerAddress" name="customerAddress" type="text" required />
+                            <label for="customerCity">City</label>
+                            <input id="customerCity" name="customerCity" type="text" required />
+                            <label for="customerState">State</label>
+                            <input id="customerState" name="customerState" type="text" required />
+                            <label for="customerZip">Zipcode</label>
+                            <input id="customerZip" name="customerZip" type="text" required />
+
+                        </fieldset>
+                        <fieldset>
+                            <legend> Payment Method</legend>
+                            <label for="cardNum"> Card Number</label>
+                            <input id="cardNum" name="cardNum" type="text" inputmode="numeric" required/>
+                            <label for="cardExp"> Card Expiration (MM/YY)</label>
+                            <input id="cardExp" name="cardExp" type="text" placeholder="MM/YY" required/>
+                            <label for="cardSec"> Card Security Code</label>
+                            <input id="cardSec" name="cardSec" type="password" inputmode="numeric" required/>
+                        </fieldset>
+                        <button id="confirmOrder" class="btn" type="submit">Confirm Order</button>
+                    </form>
+                </div>
+
+                <div class="order-summary-section">
+                    <aside id="orderSummary" arial-label="Order Summary">
+                        <h3>Order Summary
+                            <h3>
+                                <p>Subtotal: <span id="subtotal">$0.00</span></p>
+                                <p>Tax: <span id="tax">$0.00</span></p>
+                                <p>Shipping: <span id="shipping">Free</span></p>
+                                <p><strong>Total: <span id="total">$0.00</span></strong></p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+        <section id="store-info" aria-labelledby="store-info-header">
+            <h2 id="store-info-header">Store Information</h2>
+            <p> Free shipping on all orders for the next 2 years</p>
+        </section>
+    </main>
+
+    <footer id="footerCC">
+        <small> 2025 Sports Zone IT202 Team</small>
+    </footer>
+
+</body>
+
+</html>

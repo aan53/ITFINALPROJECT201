@@ -1,0 +1,50 @@
+[
+  {
+    "id": 0,
+    "price": 0,
+    "name": "NULL",
+    "imageName": "Keanu.jpg",
+    "info": "NULL",
+    "isMarked": false
+  },
+  {
+    "id": 1,
+    "price": 25.99,
+    "name": "Soccer Ball",
+    "imageName": "soccerBall.jpg",
+    "info": "Reliable Soccor Ball for Kids",
+    "isMarked": true
+  },
+  {
+    "id": 2,
+    "price": 70.99,
+    "name": "Soccer Cleats",
+    "imageName": "soccerCheats.jpg",
+    "info": "Soccer Training and Match Cleats",
+    "isMarked": true
+  },
+  {
+    "id": 3,
+    "price": 10.99,
+    "name": "Basketball",
+    "imageName": "basketBall.jpg",
+    "info": "Reliable Basket Ball for Adults",
+    "isMarked": false
+  },
+  {
+    "id": 4,
+    "price": 15.99,
+    "name": "Baseball Bat",
+    "imageName": "baseballBat.jpg",
+    "info": "Wooden Baseball Bat for Players",
+    "isMarked": false
+  },
+  {
+    "id": 5,
+    "price": 25.99,
+    "name": "Football Helmet",
+    "imageName": "footballHelmet.jpg",
+    "info": "hard Metal Football Helmet for Adults",
+    "isMarked": false
+  }
+]
